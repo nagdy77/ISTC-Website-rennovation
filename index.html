@@ -6,19 +6,25 @@
   <meta name="description" content="International Scientific Training Center — professional training in Abu Dhabi, UAE.">
   <title>ISTC | International Scientific Training Center</title>
   <link rel="icon" href="wp-content/uploads/2024/08/cropped-fav-icon-isc-1-32x32.png" sizes="32x32">
-  <link rel="stylesheet" href="wp-content/uploads/elementor/google-fonts/css/lora.css@ver=1751951754.css">
   <link rel="stylesheet" href="wp-content/uploads/elementor/google-fonts/css/roboto.css@ver=1751950299.css">
-  <link rel="stylesheet" href="custom-demo.css?v=3">
-  <script src="custom-demo.js?v=4" defer></script>
+  <link rel="stylesheet" href="wp-content/uploads/elementor/google-fonts/css/robotoslab.css@ver=1751950307.css">
+  <link rel="stylesheet" href="custom-demo.css?v=9">
+  <script src="custom-demo.js?v=9" defer></script>
 </head>
 <body class="demo-site" data-page="home">
   <div class="scroll-progress" aria-hidden="true"><span data-scroll-progress></span></div>
   <a class="skip-link" href="#main-content" data-en="Skip to content" data-ar="انتقل إلى المحتوى">Skip to content</a>
 
-  <div class="demo-bar" role="status">
-    <div class="shell demo-bar__inner">
-      <p><span class="demo-dot" aria-hidden="true"></span><strong data-en="Private client preview" data-ar="معاينة خاصة للعميل">Private client preview</strong><span class="demo-bar__sep">—</span><span data-en="Demo expires in" data-ar="تنتهي المعاينة خلال">Demo expires in</span></p>
-      <div class="countdown" data-countdown aria-label="Demo countdown"></div>
+  <div class="demo-bar" data-demo-timer>
+    <button class="demo-timer__trigger" data-demo-timer-toggle type="button" aria-expanded="false" aria-controls="demo-timer-panel">
+      <span class="demo-timer__signal"><i aria-hidden="true"></i><span data-en="DEMO" data-ar="تجريبي">DEMO</span></span>
+      <strong data-countdown-compact aria-label="Demo countdown"></strong>
+      <span class="demo-timer__chevron" aria-hidden="true">+</span>
+    </button>
+    <div class="demo-timer__panel" id="demo-timer-panel">
+      <p><span class="demo-dot" aria-hidden="true"></span><strong data-en="Interactive Preview" data-ar="معاينة تفاعلية">Interactive Preview</strong></p>
+      <span class="demo-timer__label" data-en="Expires in" data-ar="تنتهي خلال">Expires in</span>
+      <div class="countdown" data-countdown role="timer" aria-live="off" aria-label="Demo countdown"></div>
     </div>
   </div>
 
@@ -86,12 +92,20 @@
     </section>
 
     <section class="section about" id="about" data-scene="1">
-      <div class="shell split-grid">
-        <div class="image-frame reveal"><img src="wp-content/uploads/2024/08/about-home-isc.jpg" alt="ISTC professional training session" loading="lazy"><span class="image-frame__label" data-en="Abu Dhabi · UAE" data-ar="أبوظبي · الإمارات">Abu Dhabi · UAE</span></div>
-        <div class="section-copy reveal">
+      <span class="about__watermark" aria-hidden="true">ISTC</span>
+      <div class="shell about-editorial">
+        <div class="section-copy about-copy about-intro reveal">
           <p class="eyebrow" data-en="About ISTC" data-ar="عن ISTC">About ISTC</p>
-          <h2 data-en="Building capability through knowledge and experience." data-ar="نبني القدرات بالمعرفة والخبرة.">Building capability through knowledge and experience.</h2>
+          <h2 data-en="Capability grows where knowledge meets experience." data-ar="تنمو القدرات حين تلتقي المعرفة بالخبرة.">Capability grows where knowledge meets experience.</h2>
           <p data-en="International Scientific Training Center delivers high-quality training for professionals and institutions across diverse scientific and technical fields, with emphasis on hands-on experience and modern practice." data-ar="يقدم المركز الدولي للتدريب العلمي تدريباً عالي الجودة للمهنيين والمؤسسات في مجالات علمية وتقنية متنوعة، مع التركيز على الخبرة العملية والممارسات الحديثة.">International Scientific Training Center delivers high-quality training for professionals and institutions across diverse scientific and technical fields, with emphasis on hands-on experience and modern practice.</p>
+        </div>
+        <div class="about-visual reveal" data-about-depth>
+          <figure class="about-photo about-photo--primary"><img src="wp-content/uploads/2024/08/about-isct-inner.jpg" alt="ISTC professional workshop in progress" loading="lazy"></figure>
+          <figure class="about-photo about-photo--detail"><img src="wp-content/uploads/2024/08/ISC-8.jpg" alt="Focused professional learning at ISTC" loading="lazy"></figure>
+          <span class="about-visual__label" data-en="Abu Dhabi · UAE" data-ar="أبوظبي · الإمارات">Abu Dhabi · UAE</span>
+          <span class="about-visual__coordinate" aria-hidden="true">24.4539° N / 54.3773° E</span>
+        </div>
+        <div class="about-principles reveal">
           <div class="value-list"><article><b>01</b><div><h3 data-en="Practice first" data-ar="التطبيق أولاً">Practice first</h3><p data-en="Learning built around real professional contexts." data-ar="تعلم يرتبط بسياقات العمل الحقيقية.">Learning built around real professional contexts.</p></div></article><article><b>02</b><div><h3 data-en="Purposeful development" data-ar="تطوير هادف">Purposeful development</h3><p data-en="Programs structured for meaningful workplace value." data-ar="برامج مصممة لتحقيق قيمة ملموسة في بيئة العمل.">Programs structured for meaningful workplace value.</p></div></article></div>
           <a class="text-link" href="index.html@p=15.html" data-en="Discover our story →" data-ar="اكتشف قصتنا ←">Discover our story →</a>
         </div>
@@ -101,64 +115,130 @@
     <section class="section section--soft" id="training" data-scene="1">
       <div class="shell">
         <div class="section-heading reveal"><div><p class="eyebrow" data-en="Training areas" data-ar="مجالات التدريب">Training areas</p><h2 data-en="Expertise for today’s most important disciplines." data-ar="خبرات لأهم تخصصات اليوم.">Expertise for today’s most important disciplines.</h2></div><a class="text-link" href="index.html@p=1932.html" data-en="View all courses →" data-ar="عرض جميع الدورات ←">View all courses →</a></div>
-        <div class="discipline-grid">
-          <a class="discipline-card reveal" href="index.html@p=1000.html"><span>01</span><h3 data-en="Water Treatment" data-ar="معالجة المياه">Water Treatment</h3><p data-en="Technical knowledge for effective water systems." data-ar="معرفة تقنية لأنظمة مياه فعّالة.">Technical knowledge for effective water systems.</p></a>
-          <a class="discipline-card reveal" href="index.html@p=1082.html"><span>02</span><h3 data-en="Electricity" data-ar="الكهرباء">Electricity</h3><p data-en="Practical capability across electrical disciplines." data-ar="قدرات عملية في تخصصات الكهرباء.">Practical capability across electrical disciplines.</p></a>
-          <a class="discipline-card reveal" href="index.html@p=1092.html"><span>03</span><h3 data-en="Safety & Security" data-ar="السلامة والأمن">Safety & Security</h3><p data-en="Stronger awareness, systems and workplace practice." data-ar="وعي وأنظمة وممارسات أكثر قوة.">Stronger awareness, systems and workplace practice.</p></a>
-          <a class="discipline-card reveal" href="index.html@p=1106.html"><span>04</span><h3 data-en="Administration" data-ar="الإدارة">Administration</h3><p data-en="Modern skills for efficient professional operations." data-ar="مهارات حديثة لعمليات مهنية فعّالة.">Modern skills for efficient professional operations.</p></a>
-          <a class="discipline-card reveal" href="index.html@p=1119.html"><span>05</span><h3 data-en="Leadership" data-ar="القيادة">Leadership</h3><p data-en="Developing people who guide with clarity." data-ar="تطوير قادة يتقدمون برؤية واضحة.">Developing people who guide with clarity.</p></a>
-          <a class="discipline-card reveal" href="index.html@p=1133.html"><span>06</span><h3 data-en="ISO Courses" data-ar="دورات ISO">ISO Courses</h3><p data-en="Structured learning around recognized standards." data-ar="تعلم منظم حول المعايير المعترف بها.">Structured learning around recognized standards.</p></a>
-          <a class="discipline-card reveal" href="index.html@p=1143.html"><span>07</span><h3 data-en="Petroleum & Gas" data-ar="النفط والغاز">Petroleum & Gas</h3><p data-en="Sector-focused technical and operational training." data-ar="تدريب تقني وتشغيلي متخصص للقطاع.">Sector-focused technical and operational training.</p></a>
-          <a class="discipline-card reveal" href="index.html@p=1156.html"><span>08</span><h3 data-en="Environmental" data-ar="البيئة">Environmental</h3><p data-en="Knowledge for responsible, resilient operations." data-ar="معرفة لعمليات مسؤولة وأكثر استدامة.">Knowledge for responsible, resilient operations.</p></a>
+        <div class="training-explorer" data-training-explorer>
+          <div class="training-list reveal" data-reveal-sequence>
+            <button class="training-option is-active" type="button" aria-pressed="true" data-training-index="01" data-training-image="wp-content/uploads/2024/08/water-treatment-featured.jpg" data-training-href="index.html@p=1000.html" data-training-alt-en="Water treatment training at ISTC" data-training-alt-ar="تدريب معالجة المياه في ISTC"><span>01</span><span class="training-option__copy"><strong data-en="Water Treatment" data-ar="معالجة المياه">Water Treatment</strong><small data-en="Technical knowledge for effective water systems." data-ar="معرفة تقنية لأنظمة مياه فعّالة.">Technical knowledge for effective water systems.</small></span><i aria-hidden="true">↗</i></button>
+            <button class="training-option" type="button" aria-pressed="false" data-training-index="02" data-training-image="wp-content/uploads/2024/08/electricity-featured.jpg" data-training-href="index.html@p=1082.html" data-training-alt-en="Electrical engineering learning at ISTC" data-training-alt-ar="تدريب الهندسة الكهربائية في ISTC"><span>02</span><span class="training-option__copy"><strong data-en="Electricity" data-ar="الكهرباء">Electricity</strong><small data-en="Practical capability across electrical disciplines." data-ar="قدرات عملية في تخصصات الكهرباء.">Practical capability across electrical disciplines.</small></span><i aria-hidden="true">↗</i></button>
+            <button class="training-option" type="button" aria-pressed="false" data-training-index="03" data-training-image="wp-content/uploads/2024/08/safety-security-featured.jpg" data-training-href="index.html@p=1092.html" data-training-alt-en="Safety and security professional training" data-training-alt-ar="تدريب مهني في السلامة والأمن"><span>03</span><span class="training-option__copy"><strong data-en="Safety & Security" data-ar="السلامة والأمن">Safety & Security</strong><small data-en="Stronger awareness, systems and workplace practice." data-ar="وعي وأنظمة وممارسات أكثر قوة.">Stronger awareness, systems and workplace practice.</small></span><i aria-hidden="true">↗</i></button>
+            <button class="training-option" type="button" aria-pressed="false" data-training-index="04" data-training-image="wp-content/uploads/2024/08/administration-featured.jpg" data-training-href="index.html@p=1106.html" data-training-alt-en="Modern administration training" data-training-alt-ar="تدريب الإدارة الحديثة"><span>04</span><span class="training-option__copy"><strong data-en="Administration" data-ar="الإدارة">Administration</strong><small data-en="Modern skills for efficient professional operations." data-ar="مهارات حديثة لعمليات مهنية فعّالة.">Modern skills for efficient professional operations.</small></span><i aria-hidden="true">↗</i></button>
+            <button class="training-option" type="button" aria-pressed="false" data-training-index="05" data-training-image="wp-content/uploads/2024/08/leadership-featured.jpg" data-training-href="index.html@p=1119.html" data-training-alt-en="Leadership development at ISTC" data-training-alt-ar="تطوير القيادة في ISTC"><span>05</span><span class="training-option__copy"><strong data-en="Leadership" data-ar="القيادة">Leadership</strong><small data-en="Developing people who guide with clarity." data-ar="تطوير قادة يتقدمون برؤية واضحة.">Developing people who guide with clarity.</small></span><i aria-hidden="true">↗</i></button>
+            <button class="training-option" type="button" aria-pressed="false" data-training-index="06" data-training-image="wp-content/uploads/2024/08/iso-featured.jpg" data-training-href="index.html@p=1133.html" data-training-alt-en="ISO standards professional training" data-training-alt-ar="تدريب مهني على معايير ISO"><span>06</span><span class="training-option__copy"><strong data-en="ISO Courses" data-ar="دورات ISO">ISO Courses</strong><small data-en="Structured learning around recognized standards." data-ar="تعلم منظم حول المعايير المعترف بها.">Structured learning around recognized standards.</small></span><i aria-hidden="true">↗</i></button>
+            <button class="training-option" type="button" aria-pressed="false" data-training-index="07" data-training-image="wp-content/uploads/2024/08/petroleum-gas-featured.jpg" data-training-href="index.html@p=1143.html" data-training-alt-en="Petroleum and gas operations training" data-training-alt-ar="تدريب عمليات النفط والغاز"><span>07</span><span class="training-option__copy"><strong data-en="Petroleum & Gas" data-ar="النفط والغاز">Petroleum & Gas</strong><small data-en="Sector-focused technical and operational training." data-ar="تدريب تقني وتشغيلي متخصص للقطاع.">Sector-focused technical and operational training.</small></span><i aria-hidden="true">↗</i></button>
+            <button class="training-option" type="button" aria-pressed="false" data-training-index="08" data-training-image="wp-content/uploads/2024/08/environmental-featured.jpg" data-training-href="index.html@p=1156.html" data-training-alt-en="Environmental responsibility training" data-training-alt-ar="تدريب المسؤولية البيئية"><span>08</span><span class="training-option__copy"><strong data-en="Environmental" data-ar="البيئة">Environmental</strong><small data-en="Knowledge for responsible, resilient operations." data-ar="معرفة لعمليات مسؤولة وأكثر استدامة.">Knowledge for responsible, resilient operations.</small></span><i aria-hidden="true">↗</i></button>
+          </div>
+          <div class="training-visual reveal" aria-live="polite">
+            <div class="training-visual__frame"><img data-training-preview-image src="wp-content/uploads/2024/08/water-treatment-featured.jpg" alt="Water treatment training at ISTC" loading="lazy"></div>
+            <div class="training-visual__meta"><span data-training-preview-index>01</span><div><small data-en="Selected training area" data-ar="مجال التدريب المختار">Selected training area</small><strong data-training-preview-title>Water Treatment</strong><p data-training-preview-description>Technical knowledge for effective water systems.</p></div></div>
+            <a class="button button--light training-visual__link" data-training-preview-link href="index.html@p=1000.html"><span data-en="Explore this discipline" data-ar="استكشف هذا التخصص">Explore this discipline</span></a>
+          </div>
         </div>
       </div>
     </section>
 
     <section class="section featured-course" id="featured-course" data-scene="2">
       <div class="shell featured-grid">
-        <div class="featured-media reveal"><img data-course-image data-image-en="demo-assets/images/carbon-footprint-en.png" data-image-ar="demo-assets/images/carbon-footprint-ar.png" src="demo-assets/images/carbon-footprint-en.png" alt="Carbon Footprint Calculations workshop artwork" loading="lazy"></div>
+        <div class="featured-media reveal" data-carbon-media>
+          <span class="featured-media__flag" data-en="Flagship workshop" data-ar="ورشة رئيسية">Flagship workshop</span>
+          <img data-course-image data-image-en="demo-assets/images/carbon-footprint-en.png" data-image-ar="demo-assets/images/carbon-footprint-ar.png" src="demo-assets/images/carbon-footprint-en.png" alt="Carbon Footprint Calculations workshop artwork" loading="eager" fetchpriority="high">
+          <div class="featured-media__date"><strong>25—27</strong><span data-en="JUL · 2026" data-ar="يوليو · 2026">JUL · 2026</span></div>
+          <span class="featured-media__coordinate" aria-hidden="true">WORKSHOP / 03 DAYS / AD</span>
+        </div>
         <div class="featured-copy reveal">
           <p class="eyebrow" data-en="Featured workshop · July 2026" data-ar="ورشة مميزة · يوليو 2026">Featured workshop · July 2026</p>
           <h2 data-en="Carbon Footprint Calculations – Opportunities and Challenges" data-ar="حسابات البصمة الكربونية – فرص وتحديات">Carbon Footprint Calculations – Opportunities and Challenges</h2>
           <p data-en="A focused three-day workshop exploring greenhouse-gas emissions, ISO 14064, industrial emission sources, reporting, verification and low-carbon manufacturing." data-ar="ورشة مركزة لمدة ثلاثة أيام تستكشف انبعاثات غازات الدفيئة ومعيار ISO 14064 ومصادر الانبعاثات الصناعية وإعداد التقارير والتحقق والتصنيع منخفض الكربون.">A focused three-day workshop exploring greenhouse-gas emissions, ISO 14064, industrial emission sources, reporting, verification and low-carbon manufacturing.</p>
           <dl class="course-facts"><div><dt data-en="Dates" data-ar="التاريخ">Dates</dt><dd data-en="25–27 July 2026" data-ar="25–27 يوليو 2026">25–27 July 2026</dd></div><div><dt data-en="Duration" data-ar="المدة">Duration</dt><dd data-en="3 days" data-ar="3 أيام">3 days</dd></div></dl>
-          <a class="button" href="carbon-footprint-course.html" data-en="View workshop" data-ar="عرض تفاصيل الورشة">View workshop</a>
+          <a class="button" href="carbon-footprint-course.html"><span data-en="View workshop" data-ar="عرض تفاصيل الورشة">View workshop</span></a>
+        </div>
+      </div>
+      <div class="shell featured-secondary">
+        <div class="featured-secondary__heading reveal">
+          <p class="eyebrow eyebrow--light" id="more-programs-heading" data-en="More ISTC programs" data-ar="المزيد من برامج ISTC">More ISTC programs</p>
+          <a class="text-link" href="index.html@p=1932.html" data-en="View all programs →" data-ar="عرض جميع البرامج ←">View all programs →</a>
+        </div>
+        <div class="program-carousel" data-program-carousel data-speed="30">
+          <div class="program-carousel__viewport" data-program-carousel-viewport role="region" aria-labelledby="more-programs-heading">
+            <div class="program-carousel__track" data-program-carousel-track>
+              <div class="program-carousel__set" data-program-carousel-set>
+                <a class="featured-secondary-card" href="index.html@p=2392.html">
+                  <figure><img src="wp-content/uploads/2024/08/risk-managment.jpg" alt="" width="1180" height="600" loading="lazy" decoding="async" draggable="false"></figure>
+                  <div class="program-card__body"><span class="program-card__index">01</span><h3 data-en="Risk Management – ISO 31000: 2018" data-ar="إدارة المخاطر – ISO 31000: 2018">Risk Management – ISO 31000: 2018</h3><p class="program-card__footer"><small data-en="4 days · 24 hours" data-ar="4 أيام · 24 ساعة">4 days · 24 hours</small><i aria-hidden="true">↗</i></p></div>
+                </a>
+                <a class="featured-secondary-card" href="index.html@p=2409.html">
+                  <figure><img src="wp-content/uploads/2024/08/upstream.jpg" alt="" width="1180" height="600" loading="lazy" decoding="async" draggable="false"></figure>
+                  <div class="program-card__body"><span class="program-card__index">02</span><h3 data-en="Upstream Data &amp; Information Management" data-ar="إدارة بيانات ومعلومات قطاع المنبع">Upstream Data &amp; Information Management</h3><p class="program-card__footer"><small data-en="4 days · 20 hours" data-ar="4 أيام · 20 ساعة">4 days · 20 hours</small><i aria-hidden="true">↗</i></p></div>
+                </a>
+                <a class="featured-secondary-card" href="index.html@p=2424.html">
+                  <figure><img src="wp-content/uploads/2024/08/planning.jpg" alt="" width="1180" height="600" loading="lazy" decoding="async" draggable="false"></figure>
+                  <div class="program-card__body"><span class="program-card__index">03</span><h3 data-en="Planning &amp; Organization" data-ar="التخطيط والتنظيم">Planning &amp; Organization</h3><p class="program-card__footer"><small data-en="4 days · 20 hours" data-ar="4 أيام · 20 ساعة">4 days · 20 hours</small><i aria-hidden="true">↗</i></p></div>
+                </a>
+                <a class="featured-secondary-card" href="index.html@p=2379.html">
+                  <figure><img src="wp-content/uploads/2024/08/qc.jpg" alt="" width="1180" height="600" loading="lazy" decoding="async" draggable="false"></figure>
+                  <div class="program-card__body"><span class="program-card__index">04</span><h3 data-en="Quality Assurance &amp; Quality Control" data-ar="ضمان الجودة ومراقبة الجودة">Quality Assurance &amp; Quality Control</h3><p class="program-card__footer"><small data-en="5 days · 24 hours" data-ar="5 أيام · 24 ساعة">5 days · 24 hours</small><i aria-hidden="true">↗</i></p></div>
+                </a>
+                <a class="featured-secondary-card" href="index.html@p=591.html">
+                  <figure><img src="wp-content/uploads/2024/08/supply-chain.jpg" alt="" width="1180" height="600" loading="lazy" decoding="async" draggable="false"></figure>
+                  <div class="program-card__body"><span class="program-card__index">05</span><h3 data-en="Supply Chain (Production Planning &amp; Logistic)" data-ar="سلسلة الإمداد (تخطيط الإنتاج والخدمات اللوجستية)">Supply Chain (Production Planning &amp; Logistic)</h3><p class="program-card__footer"><small data-en="4 days · 20 hours" data-ar="4 أيام · 20 ساعة">4 days · 20 hours</small><i aria-hidden="true">↗</i></p></div>
+                </a>
+                <a class="featured-secondary-card" href="index.html@p=2403.html">
+                  <figure><img src="wp-content/uploads/2024/08/A-seminar-on-Awareness-CBAM.jpg" alt="" width="1180" height="600" loading="lazy" decoding="async" draggable="false"></figure>
+                  <div class="program-card__body"><span class="program-card__index">06</span><h3 data-en="A seminar on Awareness CBAM &amp; ISO (14064) Verification – To get ISO (17029) &amp; (14065)" data-ar="ندوة توعوية حول CBAM والتحقق وفق ISO (14064) للحصول على ISO (17029) و(14065)">A seminar on Awareness CBAM &amp; ISO (14064) Verification – To get ISO (17029) &amp; (14065)</h3><p class="program-card__footer"><small data-en="1 day" data-ar="يوم واحد">1 day</small><i aria-hidden="true">↗</i></p></div>
+                </a>
+                <a class="featured-secondary-card" href="index.html@p=1000.html">
+                  <figure><img src="wp-content/uploads/2024/08/water-treatment-featured.jpg" alt="" width="600" height="400" loading="lazy" decoding="async" draggable="false"></figure>
+                  <div class="program-card__body"><span class="program-card__index">07</span><h3 data-en="Water Treatment Plant description, operation and troubleshooting" data-ar="وصف محطة معالجة المياه وتشغيلها واستكشاف أعطالها وإصلاحها">Water Treatment Plant description, operation and troubleshooting</h3><p class="program-card__footer"><small data-en="Water Treatment" data-ar="معالجة المياه">Water Treatment</small><i aria-hidden="true">↗</i></p></div>
+                </a>
+                <a class="featured-secondary-card" href="index.html@p=1082.html">
+                  <figure><img src="wp-content/uploads/2024/08/electricity-featured.jpg" alt="" width="600" height="400" loading="lazy" decoding="async" draggable="false"></figure>
+                  <div class="program-card__body"><span class="program-card__index">08</span><h3 data-en="Understanding Arc Flash Phenomenon, Risk, and Incident Energy" data-ar="فهم ظاهرة القوس الكهربائي ومخاطرها وطاقة الحوادث">Understanding Arc Flash Phenomenon, Risk, and Incident Energy</h3><p class="program-card__footer"><small data-en="Electricity" data-ar="الكهرباء">Electricity</small><i aria-hidden="true">↗</i></p></div>
+                </a>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section media-story" data-scene="3">
+    <section class="section media-story" id="participation" data-scene="3">
       <div class="shell media-grid">
-        <div class="media-copy reveal"><p class="eyebrow eyebrow--light" data-en="Learning in action" data-ar="التعلم في التطبيق">Learning in action</p><h2 data-en="An environment built for participation." data-ar="بيئة مصممة للمشاركة.">An environment built for participation.</h2><p data-en="ISTC combines expert presentations, discussion, case studies, simulations, team exercises and individual action plans to make learning active and relevant." data-ar="يجمع ISTC بين عروض الخبراء والنقاش ودراسات الحالة والمحاكاة والتمارين الجماعية وخطط العمل الفردية ليكون التعلم نشطاً ومرتبطاً بالواقع.">ISTC combines expert presentations, discussion, case studies, simulations, team exercises and individual action plans to make learning active and relevant.</p><a class="button button--light" href="index.html@p=19.html" data-en="See our gallery" data-ar="شاهد معرضنا">See our gallery</a></div>
-        <div class="photo-stack reveal"><img src="wp-content/uploads/2024/08/ISC-13.jpg" alt="Participants during an ISTC training session" loading="lazy"><img src="wp-content/uploads/2024/08/ISC-17.jpg" alt="Interactive professional learning at ISTC" loading="lazy"></div>
-      </div>
-    </section>
-
-    <section class="section methodology" data-scene="3">
-      <div class="shell">
-        <div class="section-heading reveal"><div><p class="eyebrow" data-en="The ISTC approach" data-ar="منهج ISTC">The ISTC approach</p><h2 data-en="Designed around how professionals learn best." data-ar="مصمم حول أفضل طرق تعلم المهنيين.">Designed around how professionals learn best.</h2></div></div>
-        <div class="method-grid"><article class="reveal"><span>01</span><h3 data-en="Listen" data-ar="استمع">Listen</h3><p data-en="Concise expert input creates a strong foundation." data-ar="مدخلات موجزة من الخبراء تبني أساساً قوياً.">Concise expert input creates a strong foundation.</p></article><article class="reveal"><span>02</span><h3 data-en="Apply" data-ar="طبّق">Apply</h3><p data-en="Cases, simulations and exercises turn ideas into practice." data-ar="دراسات الحالة والمحاكاة تحول الأفكار إلى ممارسة.">Cases, simulations and exercises turn ideas into practice.</p></article><article class="reveal"><span>03</span><h3 data-en="Reflect" data-ar="فكّر">Reflect</h3><p data-en="Facilitated discussion connects learning to context." data-ar="النقاش الموجه يربط التعلم بالسياق.">Facilitated discussion connects learning to context.</p></article><article class="reveal"><span>04</span><h3 data-en="Advance" data-ar="تقدّم">Advance</h3><p data-en="Action plans carry development into the workplace." data-ar="خطط العمل تنقل التطوير إلى بيئة العمل.">Action plans carry development into the workplace.</p></article></div>
-        <div class="depth-stage reveal" data-depth-stage>
+        <div class="media-copy reveal"><span class="scene-index" aria-hidden="true">03 / PARTICIPATION</span><p class="eyebrow eyebrow--light" data-en="Learning in action" data-ar="التعلم في التطبيق">Learning in action</p><h2 data-en="An environment built for participation." data-ar="بيئة مصممة للمشاركة.">An environment built for participation.</h2><p data-en="ISTC combines expert presentations, discussion, case studies, simulations, team exercises and individual action plans to make learning active and relevant." data-ar="يجمع ISTC بين عروض الخبراء والنقاش ودراسات الحالة والمحاكاة والتمارين الجماعية وخطط العمل الفردية ليكون التعلم نشطاً ومرتبطاً بالواقع.">ISTC combines expert presentations, discussion, case studies, simulations, team exercises and individual action plans to make learning active and relevant.</p><a class="button button--light" href="index.html@p=19.html"><span data-en="See our gallery" data-ar="شاهد معرضنا">See our gallery</span></a></div>
+        <div class="depth-stage participation-stage reveal" data-depth-stage>
           <div class="depth-stage__glow"></div>
-          <img class="depth-plane depth-plane--back" data-depth-rate="-0.08" src="wp-content/uploads/2024/08/ISC-4.jpg" alt="ISTC learning environment" loading="lazy">
-          <img class="depth-plane depth-plane--mid" data-depth-rate="0.13" src="wp-content/uploads/2024/08/ISC-11.jpg" alt="Professional discussion during ISTC training" loading="lazy">
-          <img class="depth-plane depth-plane--front" data-depth-rate="0.23" src="wp-content/uploads/2024/08/ISC-19.jpg" alt="ISTC participant engagement" loading="lazy">
+          <img class="depth-plane depth-plane--back" data-depth-rate="-0.08" src="wp-content/uploads/2024/08/isct-18.jpg" alt="Full-room facilitated ISTC discussion" loading="lazy">
+          <img class="depth-plane depth-plane--mid" data-depth-rate="0.13" src="wp-content/uploads/2024/08/isct-20.jpg" alt="ISTC industrial-site learning cohort" loading="lazy">
+          <img class="depth-plane depth-plane--front" data-depth-rate="0.23" src="wp-content/uploads/2024/08/ISC-11.jpg" alt="ISTC participant team moment" loading="lazy">
           <div class="depth-stage__copy"><span data-en="Learning has depth" data-ar="للتعلم أبعاد">Learning has depth</span><strong data-en="Knowledge moves through conversation, practice and reflection." data-ar="تتطور المعرفة بالحوار والتطبيق والتأمل.">Knowledge moves through conversation, practice and reflection.</strong></div>
         </div>
       </div>
     </section>
 
-    <section class="cta-band" data-scene="3">
-      <div class="shell cta-band__inner reveal"><div><p class="eyebrow eyebrow--light" data-en="Let’s build capability" data-ar="لنَبْنِ القدرات">Let’s build capability</p><h2 data-en="Training shaped around your organization." data-ar="تدريب مصمم حول احتياجات مؤسستك.">Training shaped around your organization.</h2></div><a class="button button--light" href="index.html@p=1212.html" data-en="Request a training proposal" data-ar="اطلب مقترحاً تدريبياً">Request a training proposal</a></div>
+    <section class="section methodology" id="methodology" data-scene="3">
+      <div class="shell">
+        <div class="section-heading reveal"><div><p class="eyebrow" data-en="The ISTC approach" data-ar="منهج ISTC">The ISTC approach</p><h2 data-en="Designed around how professionals learn best." data-ar="مصمم حول أفضل طرق تعلم المهنيين.">Designed around how professionals learn best.</h2></div></div>
+        <ol class="method-pathway reveal" data-reveal-sequence>
+          <li class="method-step" style="--step:0"><span>01</span><i aria-hidden="true"></i><div><h3 data-en="Experience" data-ar="اختبر">Experience</h3><p data-en="Expert insight creates a clear, relevant foundation." data-ar="رؤى الخبراء تبني أساساً واضحاً ومرتبطاً بالواقع.">Expert insight creates a clear, relevant foundation.</p></div></li>
+          <li class="method-step" style="--step:1"><span>02</span><i aria-hidden="true"></i><div><h3 data-en="Apply" data-ar="طبّق">Apply</h3><p data-en="Cases, simulations and exercises turn ideas into practice." data-ar="دراسات الحالة والمحاكاة تحول الأفكار إلى ممارسة.">Cases, simulations and exercises turn ideas into practice.</p></div></li>
+          <li class="method-step" style="--step:2"><span>03</span><i aria-hidden="true"></i><div><h3 data-en="Think" data-ar="فكّر">Think</h3><p data-en="Facilitated discussion connects learning to context." data-ar="النقاش الموجه يربط التعلم بالسياق.">Facilitated discussion connects learning to context.</p></div></li>
+          <li class="method-step" style="--step:3"><span>04</span><i aria-hidden="true"></i><div><h3 data-en="Advance" data-ar="تقدّم">Advance</h3><p data-en="Action plans carry development into the workplace." data-ar="خطط العمل تنقل التطوير إلى بيئة العمل.">Action plans carry development into the workplace.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="cta-band" id="final-cta" data-scene="3">
+      <div class="shell cta-band__inner reveal">
+        <span class="cta-band__index" aria-hidden="true">04 / NEXT</span>
+        <div><p class="eyebrow eyebrow--light" data-en="Let’s build capability" data-ar="لنَبْنِ القدرات">Let’s build capability</p><h2 data-en="Training shaped around your organization." data-ar="تدريب مصمم حول احتياجات مؤسستك.">Training shaped around your organization.</h2><p class="cta-band__lead" data-en="Bring us the challenge. We’ll shape the learning journey around your people, context and ambitions." data-ar="شاركنا التحدي، وسنصمم رحلة التعلم حول فريقك وسياقك وطموحاتك.">Bring us the challenge. We’ll shape the learning journey around your people, context and ambitions.</p></div>
+        <div class="cta-band__actions"><a class="button button--light" href="index.html@p=1212.html"><span data-en="Request a training proposal" data-ar="اطلب مقترحاً تدريبياً">Request a training proposal</span></a><a class="cta-contact" href="index.html@p=31.html"><span data-en="Talk to our team" data-ar="تحدث مع فريقنا">Talk to our team</span><i aria-hidden="true">↗</i></a></div>
+      </div>
     </section>
   </main>
 
-  <footer class="site-footer">
+  <footer class="site-footer" id="site-footer">
     <div class="shell footer-grid">
-      <div class="footer-brand"><img src="wp-content/uploads/2024/08/isc-new-logo-footer.png" alt="ISTC"><p data-en="High-quality scientific and professional training, grounded in practical experience and modern knowledge." data-ar="تدريب علمي ومهني عالي الجودة، يرتكز على الخبرة العملية والمعرفة الحديثة.">High-quality scientific and professional training, grounded in practical experience and modern knowledge.</p></div>
+      <div class="footer-brand"><span class="footer-brand__kicker" data-en="Training today · Leading tomorrow" data-ar="نتدرب اليوم · لنقود غداً">Training today · Leading tomorrow</span><img src="wp-content/uploads/2024/08/isc-new-logo-footer.png" alt="ISTC"><p data-en="High-quality scientific and professional training, grounded in practical experience and modern knowledge." data-ar="تدريب علمي ومهني عالي الجودة، يرتكز على الخبرة العملية والمعرفة الحديثة.">High-quality scientific and professional training, grounded in practical experience and modern knowledge.</p><a class="footer-brand__mail" href="mailto:info@istc.ae">info@istc.ae <span aria-hidden="true">↗</span></a></div>
       <div><h2 data-en="Explore" data-ar="استكشف">Explore</h2><a href="index.html@p=15.html" data-en="About us" data-ar="من نحن">About us</a><a href="index.html@p=1932.html" data-en="Courses" data-ar="الدورات">Courses</a><a href="index.html@p=2047.html" data-en="Events" data-ar="الفعاليات">Events</a><a href="index.html@p=19.html" data-en="Gallery" data-ar="المعرض">Gallery</a></div>
       <div><h2 data-en="Training" data-ar="التدريب">Training</h2><a href="index.html@p=1000.html" data-en="Water Treatment" data-ar="معالجة المياه">Water Treatment</a><a href="index.html@p=1133.html" data-en="ISO Courses" data-ar="دورات ISO">ISO Courses</a><a href="index.html@p=1143.html" data-en="Petroleum & Gas" data-ar="النفط والغاز">Petroleum & Gas</a><a href="index.html@p=1156.html" data-en="Environmental" data-ar="البيئة">Environmental</a></div>
-      <div class="footer-contact"><h2 data-en="Contact" data-ar="تواصل معنا">Contact</h2><p>Al Hisn West, Abu Dhabi, UAE</p><a href="tel:+97126714944">+971 2 671 4944</a><a href="tel:+971555301418">+971 55 530 1418</a><a href="mailto:info@istc.ae">info@istc.ae</a></div>
+      <div class="footer-contact"><h2 data-en="Contact" data-ar="تواصل معنا">Contact</h2><p data-en="Al Hisn West, Abu Dhabi, UAE" data-ar="الحصن غرب، أبوظبي، الإمارات">Al Hisn West, Abu Dhabi, UAE</p><a href="tel:+97126714944">+971 2 671 4944</a><a href="tel:+971555301418">+971 55 530 1418</a><span class="footer-contact__hours" data-en="Mon—Fri · 08:00—17:00" data-ar="الإثنين—الجمعة · 08:00—17:00">Mon—Fri · 08:00—17:00</span></div>
     </div>
     <div class="shell footer-bottom"><p>Copyright © ISTC 2026. <span data-en="All rights reserved." data-ar="جميع الحقوق محفوظة.">All rights reserved.</span></p><p data-en="Static client demonstration" data-ar="عرض توضيحي ثابت للعميل">Static client demonstration</p></div>
   </footer>
